@@ -8,7 +8,7 @@
     "@types/node": "12.12.21",
     "@bazel/bazel": "^2.0.0",
     "@bazel/ibazel": "^0.11.0",
-    "@bazel/typescript": "^1.0.0",
+    "@bazel/typescript": "^5.8.1",
     "typescript": "~3.7.4"
   },
   "scripts": {
